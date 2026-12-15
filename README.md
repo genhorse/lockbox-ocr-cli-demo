@@ -59,30 +59,20 @@ CGO_ENABLED=0 go build -o lockbox-ocr-cli-demo .
 * -max-tokens — Maximum generated tokens (default: 1024)
 * -timeout — HTTP timeout in seconds (default: 180)
 
-### Full Commercial Core & IP Acquisition ($25,000)
+---
+
+## Full Commercial Core & IP Acquisition ($25,000)
+
 This repository contains only a minimal open-source CLI demonstration of the vision-OCR step (MIT License).
 
-The complete production suite—LockBox Analytics v2.5.1 and LockBoxPlugins v1.0.7—is a proprietary cross-platform system (Windows, Linux, macOS)
+The complete production suite—**LockBox Analytics v2.5.1** and **LockBoxPlugins v1.0.7**—is a proprietary cross-platform system (Windows, Linux, macOS) built in Pure Go (`CGO_ENABLED=0`), C++, and Cython, designed to run 100% offline on a standard 16 GB RAM office laptop with zero GPU:
 
-built in Pure Go (CGO_ENABLED=0), C++, and Cython, designed to run 100% offline on a standard 16 GB RAM office laptop with zero GPU:
+* **End-to-End Logistics & Accounting Automation:** Turns a morning batch of scanned delivery notes into optimized delivery routes, printable vehicle loading maps, and structured `.xlsx` sheets for accounting, tax reporting, and bank-client imports.
+* **Two-Stage Local AI Pipeline:** Combines on-demand `Qwen3-VL-2B` vision extraction (automatically unloading VLM weights after processing to save RAM) with `Gemma-4-E2B` deterministic normalization and hash-based duplicate skipping.
+* **Modular Plugin Suite & Extensibility:** Includes `scannerd`, `logisticsd`, `dbanalyticsd`, dynamic schema inspection, and external JS hooks for client-specific ERP/bank spreadsheet formats without recompiling the core.
+* **Offline Commercial Licensing:** Built-in hardware-bound `RSA-PSS` license verification for clean B2B distribution.
 
-End-to-End Logistics & Accounting Automation: Turns a morning batch of scanned delivery notes into optimized delivery routes,
+Full intellectual property rights and complete source code ownership are available for acquisition for **$25,000** by an SMB systems integrator or B2B software vendor, including direct architectural onboarding for your engineering team and technical specification templates for delegating custom client plugins.
 
-printable vehicle loading maps, and structured .xlsx sheets for accounting, tax reporting, and bank-client imports.
-
-Two-Stage Local AI Pipeline: Combines on-demand Qwen3-VL-2B vision extraction
-
-(automatically unloading VLM weights after processing to save RAM) with Gemma-4-E2B deterministic normalization and hash-based duplicate skipping.
-
-Modular Plugin Suite & Extensibility:
-
-Includes scannerd, logisticsd, dbanalyticsd, dynamic schema inspection, and external JS hooks for client-specific ERP/bank spreadsheet formats without recompiling the core.
-
-Offline Commercial Licensing: Built-in hardware-bound RSA-PSS license verification for clean B2B distribution.
-
-Full intellectual property rights and complete source code ownership are available for acquisition for $25,000 by an SMB systems integrator or B2B software vendor, including direct architectural onboarding for your engineering team and technical specification templates for delegating custom client plugins.
-
-Author: Gennadiy Konev — Principal Systems Architect (Former Senior Application Developer at Oracle), Kharkiv, Ukraine
-
-LinkedIn: https://www.linkedin.com/in/gennadiy-konev/
-
+* **Author:** Gennadiy Konev — Principal Systems Architect (Former Senior Application Developer at Oracle), Kharkiv, Ukraine
+* **LinkedIn:** https://www.linkedin.com/in/gennadiy-konev/
