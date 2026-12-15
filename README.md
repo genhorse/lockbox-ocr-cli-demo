@@ -9,11 +9,11 @@ It encodes a single document image (`PNG`, `JPG`, `WEBP`), sends it to a local `
 ## 1. Where to Get the Runtime and Models
 
 ### Inference Runtime (`llama.cpp` / `llama-server`)
-* Official repository and prebuilt release binaries: `[https://github.com/ggml-org/llama.cpp/releases](https://github.com/ggml-org/llama.cpp/releases)`
+* Official repository and prebuilt release binaries: `https://github.com/ggml-org/llama.cpp/releases`
 * Download the archive matching your OS and CPU/GPU setup (for example, Windows CPU/Vulkan or Linux/macOS builds) and extract `llama-server` (or `llama-server.exe`).
 
 ### Vision-Language Model (`Qwen3-VL-2B-Instruct` GGUF + Multimodal Projector)
-* Search Hugging Face (`[https://huggingface.co](https://huggingface.co)`) for `Qwen3-VL-2B-Instruct-GGUF` (or `Qwen3VL-2B-Instruct` GGUF quantizations).
+* Search Hugging Face (`https://huggingface.co`) for `Qwen3-VL-2B-Instruct-GGUF` (or `Qwen3VL-2B-Instruct` GGUF quantizations).
 * Download both files into a local directory (for example, `./models/`):
   1. Main GGUF model weights: `Qwen3VL-2B-Instruct-Q4_K_M.gguf`
   2. Multimodal vision projector (`mmproj`): `mmproj-Qwen3VL-2B-Instruct-F16.gguf`
@@ -52,12 +52,12 @@ CGO_ENABLED=0 go build -o lockbox-ocr-cli-demo .
 
 ### Available CLI flags:
 
-* -image — Path to input image (.png, .jpg, .jpeg, .webp)
-* -endpoint — Local llama-server URL (default: http://127.0.0.1:8082/v1/chat/completions)
-* -model — Model name passed in request payload (default: Qwen3VL-2B-Instruct-Q4_K_M.gguf)
-* -prompt — Custom extraction instruction in English
-* -max-tokens — Maximum generated tokens (default: 1024)
-* -timeout — HTTP timeout in seconds (default: 180)
+* `-image` — Path to input image (.png, .jpg, .jpeg, .webp)
+* `-endpoint` — Local llama-server URL (default: `http://127.0.0.1:8082/v1/chat/completions`)
+* `-model` — Model name passed in request payload (default: `Qwen3VL-2B-Instruct-Q4_K_M.gguf`)
+* `-prompt` — Custom extraction instruction in English
+* `-max-tokens` — Maximum generated tokens (default: 1024)
+* `-timeout` — HTTP timeout in seconds (default: 180)
 
 ---
 
@@ -65,7 +65,7 @@ CGO_ENABLED=0 go build -o lockbox-ocr-cli-demo .
 
 This repository contains only a minimal open-source CLI demonstration of the vision-OCR step (MIT License).
 
-The complete production suite—**LockBox Analytics v2.5.1** and **LockBoxPlugins v1.0.7**—is a proprietary cross-platform system (Windows, Linux, macOS) built in Pure Go (`CGO_ENABLED=0`), C++, and Cython, designed to run 100% offline on a standard 16 GB RAM office laptop with zero GPU:
+The complete production suite—**LockBox Analytics v2.5.1** and **LockBoxPlugins v1.0.7** — is a proprietary cross-platform system (Windows, Linux, macOS) built in Pure Go (`CGO_ENABLED=0`), C++, and Cython, designed to run 100% offline on a standard 16 GB RAM office laptop with zero GPU:
 
 * **End-to-End Logistics & Accounting Automation:** Turns a morning batch of scanned delivery notes into optimized delivery routes, printable vehicle loading maps, and structured `.xlsx` sheets for accounting, tax reporting, and bank-client imports.
 * **Two-Stage Local AI Pipeline:** Combines on-demand `Qwen3-VL-2B` vision extraction (automatically unloading VLM weights after processing to save RAM) with `Gemma-4-E2B` deterministic normalization and hash-based duplicate skipping.
