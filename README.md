@@ -44,7 +44,7 @@ On Windows (PowerShell or CMD), replace ./llama-server with llama-server.exe and
 CGO_ENABLED=0 go build -o lockbox-ocr-cli-demo .
 ~~~
 
-Run OCR on a scanned delivery note or invoice and print the extracted text to the console:
+### Run OCR on a scanned delivery note or invoice and print the extracted text to the console:
 
 ~~~bash
 ./lockbox-ocr-cli-demo -image ./delivery_note.png
@@ -62,13 +62,21 @@ Run OCR on a scanned delivery note or invoice and print the extracted text to th
 ### Full Commercial Core & IP Acquisition ($25,000)
 This repository contains only a minimal open-source CLI demonstration of the vision-OCR step (MIT License).
 
-The complete production suite—LockBox Analytics v2.5.1 and LockBoxPlugins v1.0.7—is a proprietary cross-platform system (Windows, Linux, macOS) built in Pure Go (CGO_ENABLED=0), C++, and Cython, designed to run 100% offline on a standard 16 GB RAM office laptop with zero GPU:
+The complete production suite—LockBox Analytics v2.5.1 and LockBoxPlugins v1.0.7—is a proprietary cross-platform system (Windows, Linux, macOS)
 
-End-to-End Logistics & Accounting Automation: Turns a morning batch of scanned delivery notes into optimized delivery routes, printable vehicle loading maps, and structured .xlsx sheets for accounting, tax reporting, and bank-client imports.
+built in Pure Go (CGO_ENABLED=0), C++, and Cython, designed to run 100% offline on a standard 16 GB RAM office laptop with zero GPU:
 
-Two-Stage Local AI Pipeline: Combines on-demand Qwen3-VL-2B vision extraction (automatically unloading VLM weights after processing to save RAM) with Gemma-4-E2B deterministic normalization and hash-based duplicate skipping.
+End-to-End Logistics & Accounting Automation: Turns a morning batch of scanned delivery notes into optimized delivery routes,
 
-Modular Plugin Suite & Extensibility: Includes scannerd, logisticsd, dbanalyticsd, dynamic schema inspection, and external JS hooks for client-specific ERP/bank spreadsheet formats without recompiling the core.
+printable vehicle loading maps, and structured .xlsx sheets for accounting, tax reporting, and bank-client imports.
+
+Two-Stage Local AI Pipeline: Combines on-demand Qwen3-VL-2B vision extraction
+
+(automatically unloading VLM weights after processing to save RAM) with Gemma-4-E2B deterministic normalization and hash-based duplicate skipping.
+
+Modular Plugin Suite & Extensibility:
+
+Includes scannerd, logisticsd, dbanalyticsd, dynamic schema inspection, and external JS hooks for client-specific ERP/bank spreadsheet formats without recompiling the core.
 
 Offline Commercial Licensing: Built-in hardware-bound RSA-PSS license verification for clean B2B distribution.
 
