@@ -59,6 +59,59 @@ CGO_ENABLED=0 go build -o lockbox-ocr-cli-demo .
 * `-max-tokens` — Maximum generated tokens (default: 1024)
 * `-timeout` — HTTP timeout in seconds (default: 180)
 
+## 4. Sample Input and Console Output
+
+Sample test document (`samples/Delivery_Note_ORD-2026-1121.png`):
+
+![Sample Delivery Note](samples/Delivery_Note_ORD-2026-1121.png)
+
+Run the CLI binary against the sample image:
+
+~~~bash
+./lockbox-ocr-cli-demo -image ./samples/Delivery_Note_ORD-2026-1121.png
+~~~
+
+### Example console output:
+
+## 4. Sample Input and Console Output
+
+Sample document (`samples/Delivery_Note_ORD-2026-1121.png`):
+
+![Sample Delivery Note](samples/Delivery_Note_ORD-2026-1121.png)
+
+Actual CLI run on Windows (CPU-only `llama-server` with `Qwen3-VL-2B-Instruct-Q4_K_M.gguf`):
+
+~~~text
+$ ./lockbox-ocr-cli-demo.exe -image ./samples/Delivery_Note_ORD-2026-1121.png
+COMMERCIAL DELIVERY NOTE
+Doc #: ORD-2026-1121
+
+SUPPLIER / ISSUER:
+Bavaria Electro GmbH
+Industriestrasse 44, Munich, DE
+
+SHIP TO / CLIENT:
+Kiel Marine Systems
+Port Terminal Gate 4, Kiel, DE
+
+Order ID: ORD-2026-1121
+Order Date: 2026-09-28
+Delivery Status: Delivered
+Sales Rep ID: REP-02
+Payment Terms: Net 30 Days
+Currency: USD ($)
+
+SKU           Product Description           Qty     Unit Price     Line Total
+IND-102      DIN-Rail Power Supply 240W     20      83.40      1668.00
+
+TOTAL INVOICE AMOUNT: $1,668.00
+
+GOODS RECEIVED & VERIFIED
+Status: Delivered | 2026-09-28
+
+[Completed in 15.33s]
+~~~
+
 ---
 
 ## Full Commercial Core & IP Acquisition ($25,000)
