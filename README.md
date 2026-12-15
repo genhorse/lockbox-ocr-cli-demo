@@ -61,20 +61,6 @@ CGO_ENABLED=0 go build -o lockbox-ocr-cli-demo .
 
 ## 4. Sample Input and Console Output
 
-Sample test document (`samples/Delivery_Note_ORD-2026-1121.png`):
-
-![Sample Delivery Note](samples/Delivery_Note_ORD-2026-1121.png)
-
-Run the CLI binary against the sample image:
-
-~~~bash
-./lockbox-ocr-cli-demo -image ./samples/Delivery_Note_ORD-2026-1121.png
-~~~
-
-### Example console output:
-
-## 4. Sample Input and Console Output
-
 Sample document (`samples/Delivery_Note_ORD-2026-1121.png`):
 
 ![Sample Delivery Note](samples/Delivery_Note_ORD-2026-1121.png)
